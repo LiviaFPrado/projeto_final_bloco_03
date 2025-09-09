@@ -7,16 +7,9 @@ function Home() {
                         <h2 className='text-5xl font-bold'>
                             Farmácia Online
                         </h2>
-                        <p className='text-xl'>
-                            Faça seu pedido aqui!
-                        </p>
 
-                        <div className="flex justify-around gap-4">
-                            <div className='rounded text-white 
-                                            border-white border-solid border-2 py-2 px-4'>
-                                Nova Postagem
-                            </div>
-                        </div>
+
+
                     </div>
 
                     <div className="flex justify-center ">
